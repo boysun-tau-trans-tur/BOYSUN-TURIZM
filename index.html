@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Boysun_Surkhandarya.JPG" alt="Boysun">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOYSUN TAO TRANS TUR | Insoniyat Merosi</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <style>
+        :root { 
+            --gold: #d4af37; 
+            --bg: #050505; 
+            --text: #ffffff; 
+            --gray: #aaa;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        
+        body { 
+            background-color: var(--bg); 
+            color: var(--text); 
+            font-family: 'Outfit', sans-serif; 
+            overflow-x: hidden; 
+        }
+
+        /* 1. Background Overlay */
+        .hero-bg {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100vh;
+            z-index: -1; 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://wikimedia.org');
+            background-size: cover;
+            background-position: center;
+            filter: grayscale(30%) brightness(0.5);
+        }
+
+        /* 2. Navigation */
+        nav {
+            position: fixed; top: 0; width: 100%; padding: 30px 60px;
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000; background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+        }
+        .logo { font-family: 'Syncopate'; font-weight: 700; font-size: 1.1rem; letter-spacing: 3px; color: var(--gold); }
+        .logo span { color: white; font-size: 0.8rem; }
+        
+        .nav-links a { 
+            color: white; text-decoration: none; margin-left: 30px; 
+            font-family: 'Syncopate'; font-size: 0.7rem; letter-spacing: 2px;
+            opacity: 0.7; transition: 0.4s;
+        }
+        .nav-links a:hover { opacity: 1; color: var(--gold); }
+
+        /* 3. Hero Section */
+        .hero { 
+            height: 100vh; 
+            display: flex; 
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center; 
+            text-align: center;
+            padding: 0 5%;
+        }
+        .hero h1 { 
+            font-family: 'Syncopate'; font-size: clamp(2.5rem, 8vw, 8rem); 
+            line-height: 0.9; text-transform: uppercase; margin-bottom: 20px;
+        }
+        .hero-info {
+            letter-spacing: 8px; font-size: 0.9rem; font-weight: 300; color: var(--gold);
+            text-transform: uppercase; border-top: 1px solid rgba(212, 175, 55, 0.3);
+            padding-top: 20px;
+        }
+
+        /* 4. Content Sections */
+        section { min-height: 80vh; padding: 100px 10%; display: flex; align-items: center; }
+        .content-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+        }
+        .text-box h2 { font-family: 'Syncopate'; font-size: 2.2rem; color: var(--gold); margin-bottom: 25px; }
+        .text-box p { font-size: 1.1rem; line-height: 1.8; color: var(--gray); text-align: justify; }
+        
+        .image-box img { width: 100%; border-radius: 10px; filter: contrast(1.1); border: 1px solid #222; }
+
+        /* 5. Gallery */
+        .gallery-wrap { padding: 100px 5%; background: #080808; display: block !important; }
+        .gallery-grid {
+            display: grid; grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 250px; gap: 15px; margin-top: 50px;
+        }
+        .gallery-item { position: relative; overflow: hidden; border-radius: 5px; cursor: pointer; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.8s; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        
+        .w-2 { grid-column: span 2; }
+        .h-2 { grid-row: span 2; }
+
+        .img-caption {
+            position: absolute; bottom: 0; left: 0; width: 100%;
+            font-family: 'Syncopate'; font-size: 0.6rem; letter-spacing: 1px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.9)); 
+            padding: 20px; opacity: 0; transition: 0.4s;
+        }
+        .gallery-item:hover .img-caption { opacity: 1; }
+
+        footer { 
+            padding: 50px; text-align: center; background: #000;
+            border-top: 1px solid #111; color: var(--gray);
+        }
+        .inn-info { font-size: 0.7rem; letter-spacing: 3px; margin-top: 10px; color: var(--gold); }
+
+        @media (max-width: 768px) {
+            .content-grid { grid-template-columns: 1fr; }
+            nav { padding: 20px; flex-direction: column; gap: 20px; }
+            .nav-links a { margin: 0 10px; }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-bg"></div>
+
+    <nav>
+        <div class="logo">BOYSUN TAO TRANS TUR <span>MCHJ</span></div>
+        <div class="nav-links">
+            <a href="#about">Meros</a>
+            <a href="#nature">Tabiat</a>
+            <a href="#gallery">Galereya</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <h1>BOYSUN</h1>
+        <div class="hero-info">BOYSUN TAO TRANS TUR | OKED: 79120 | INN:312137709</div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="content-grid">
+            <div class="text-box">
+                <h2>UNESCO Merosi</h2>
+                <p>Boysun tumani o‘zining qadimiy an’analari, folklor san’ati va noyob turmush tarzi bilan dunyoni hayratga solib keladi. 2001-yilda UNESCO tomonidan "Insoniyatning og'zaki va nomoddiy madaniy merosi durdonasi" deb e'tirof etilgan ushbu hududda ming yillik sivilizatsiya sirlari yashirin.</p>
+            </div>
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM0dCIKIdfOcI0t18gVKYiXuAPAoj76_vzig&s" alt="Boysun">
+            </div>
+        </div>
+    </section>
+
+    <!-- Nature Section -->
+    <section id="nature" style="background: rgba(0,0,0,0.4);">
+        <div class="content-grid">
+            <div class="image-box">
+                <img src="https://central-asia.guide/wp-content/uploads/2024/12/boysun-town-1024x682.jpg" alt="Nature">
+            </div>
+            <div class="text-box">
+                <h2>Geografiya va Tabiat</h2>
+                <p>Surxondaryo viloyatining shimoli-g‘arbiy qismida, Hisor tog‘ tizmasining Boysuntog‘ etaklarida joylashgan. Baland tog‘lar, chuqur daralar va yashil vodiylar Boysunning o‘ziga xos manzarasini belgilaydi. Bu yerda mashhur Darband darasi va shifobaxsh Omonxona bulog‘i joylashgan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-wrap">
+        <div style="text-align: center; width: 100%;">
+            <h2 style="font-family: 'Syncopate'; letter-spacing: 10px; color: var(--gold);">VIZUAL EKSPEDITSIYA</h2>
+        </div>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item w-2 h-2">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQQl-1dbPd990mht0tWX9MymJ1tPP9a881bQ&s" alt="Kanyon">
+                <div class="img-caption">Tabiati</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMuf4DrbsyGO23-rWaho8bTJGux2EyG7i6Wg&s" alt="Mountains">
+                <div class="img-caption">Hisor tizmasi</div>
+            </div>
+            <div class="gallery-item h-2">
+                <img src="https://api.darakchi.uz/media/news_preview/2024/07/28/bf_BrI9YnRrvJkntzPmLlatQMdVR6x3I-xl_nzRcj5h_q24IyoU_Y347Y6I_SIOY98m_KnEXl3M_mHrewjY.medium.webp" alt="Culture">
+                <div class="img-caption">Folklor sadosi</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPRjpHRzhGKiSgKpaWvEVg4omDSzy3shsvEw&s" alt="Village">
+                <div class="img-caption">Padang adirlari</div>
+            </div>
+            <div class="gallery-item w-2">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF5BphY9P4nGSX4dd2EuN8q_xTUa46t_4AeA&s" alt="Crafts">
+                <div class="img-caption">Milliy hunarmandchilik</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGYw0494rU85oa5OXz5xaXcABR2fhHTG-8uQ&s" alt="Omonxona">
+                <div class="img-caption">Omonxona suvi</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; TEL:+99895-244-88-66</p>
+        <div class="inn-info">Manzil:Surxondaryo Viloyati,Boysun tumani,Tuzbozor MFY, ABU RAYXON BERUNIY ko'chasi 1 tor ko'chasi 4-uy</div>
+    </footer>
+
+</body>
+</html>
